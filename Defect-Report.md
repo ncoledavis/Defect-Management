@@ -1,7 +1,5 @@
 # Defect Management Practice
 
-I looked through the booking app code (`airbnb-clone-ts/src/pages/AddBooking.tsx`, `BookingContext.tsx`, `Bookings.tsx`) and compared it to the requirements. The booking page is at `/bookings/add`.
-
 ## Step 1: Classify the Findings
 
 | Finding | Classification | Explanation |
@@ -82,4 +80,4 @@ Severity is how bad the problem is for the app. Priority is how soon it should b
 
 ## AI Transparency
 
-I used AI to help look through the code and organize this file, then wrote it up in my own words.
+AI was used to organize the information on this file.
